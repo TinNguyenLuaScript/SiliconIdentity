@@ -1,0 +1,42 @@
+# Build artifacts
+/bin/
+/build/
+/target/
+/out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Java / Android
+*.class
+*.dex
+*.apk
+*.aar
+.gradle/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & Temporary files
+*.log
+/tmp/
